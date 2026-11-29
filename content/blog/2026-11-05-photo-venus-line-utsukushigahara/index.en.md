@@ -15,9 +15,9 @@ googlePhotoUrl = 'https://photos.app.goo.gl/pUJ8z2c4iAGAESF17'
 googleDriveUrl = 'https://drive.google.com/drive/folders/1EvzUrdoQ64qB04mBLoVUb6BIWjj8Y8RZ'
 +++
 
-<!--
-{{< medium-link url="https://medium.com/@md.irohas/..." >}}
--->
+
+{{< medium-link url="https://medium.com/@md.irohas/photo-venus-line-and-utsukushigahara-nagano-japan-october-2026-0535f44fae59?sharedUserId=md.irohas" >}}
+
 
 {{< blog-disclaimer lang="en" >}}
 

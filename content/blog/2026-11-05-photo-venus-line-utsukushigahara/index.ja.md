@@ -15,9 +15,9 @@ googlePhotoUrl = 'https://photos.app.goo.gl/pUJ8z2c4iAGAESF17'
 googleDriveUrl = 'https://drive.google.com/drive/folders/1EvzUrdoQ64qB04mBLoVUb6BIWjj8Y8RZ'
 +++
 
-<!--
-{{< note-link url="https://note.com/md_irohas/n/..." >}}
--->
+
+{{< note-link url="https://note.com/md_irohas/n/nb20ddae7dc7a" >}}
+
 
 {{< blog-disclaimer lang="ja" >}}
 
@@ -51,8 +51,9 @@ googleDriveUrl = 'https://drive.google.com/drive/folders/1EvzUrdoQ64qB04mBLoVUb6
 道路脇に10〜20台ほど停められる無料駐車場があり、白樺湖や茅野市方面を一望することができます。
 
 {{< google-maps-2
-  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d103130.04635562067!2d138.2084292!3d36.1223902!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601c539f50467fcf%3A0x1152d9daf47953b8!2z55m95qi65rmW5bGV5pyb5Y-w6aeQ6LuK5aC0!5e0!3m2!1sen!2sjp!4v1795832274459!5m2!1sen!2sjp"
+  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12896.43735711078!2d138.2004447!3d36.0908226!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601c539f50467fcf%3A0x1152d9daf47953b8!2z55m95qi65rmW5bGV5pyb5Y-w6aeQ6LuK5aC0!5e0!3m2!1sja!2sjp!4v1795948367366!5m2!1sja!2sjp"
   >}}
+
 
 朝10時頃に到着するとすでに混雑していましたが、何とか車を停めて散策へ。
 
@@ -94,7 +95,7 @@ googleDriveUrl = 'https://drive.google.com/drive/folders/1EvzUrdoQ64qB04mBLoVUb6
 ビーナスラインを白樺湖から西へ10分弱走ると、霧ヶ峰富士見台展望台に到着します。
 
 {{< google-maps-2
-  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d25791.64420135775!2d138.18267385959786!3d36.09457217071152!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601c53de3755bf1f%3A0x1cb46ac6084f5d0e!2z6Zyn44O25bOwIOWvjOWjq-imi-WPsCDlsZXmnJvlj7A!5e0!3m2!1sen!2sjp!4v1795866653336!5m2!1sen!2sjp"
+  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12896.71756686619!2d138.1899915!3d36.0891148!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601c53de3755bf1f%3A0x1cb46ac6084f5d0e!2z6Zyn44O25bOwIOWvjOWjq-imi-WPsCDlsZXmnJvlj7A!5e0!3m2!1sja!2sjp!4v1795948316290!5m2!1sja!2sjp"
   >}}
 
 ここの駐車場は広めですが、それでも11時前にはほぼ満車でした。
@@ -181,7 +182,7 @@ Googleマップ上では渋滞表示はなかったのですが、実際には�
 空きを探して巡回する車も多く、駐車するのも大変でした。
 
 {{< google-maps-2
-  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d102987.51662798313!2d138.1395433!3d36.2307505!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601da98f6014a045%3A0x35129f6217ffcd58!2sRoadside%20Station%20Utsukushigahara%20Kogen%20Parking%20Lot!5e0!3m2!1sen!2sjp!4v1795833325477!5m2!1sen!2sjp"
+  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12873.52503689129!2d138.1429015!3d36.2302314!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601da8bfe4d49089%3A0x249d2ab57d43f14!2z6YGT44Gu6aeFIOe-juODtuWOn-mrmOWOnw!5e0!3m2!1sja!2sjp!4v1795948082403!5m2!1sja!2sjp"
   >}}
 
 ようやく道の駅へ。
@@ -198,7 +199,7 @@ Googleマップ上では渋滞表示はなかったのですが、実際には�
 牛伏山は美ヶ原高原にある山で、道の駅から20分ほどで山頂まで登ることができます。
 
 {{< google-maps-2
-  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6436.593862220951!2d138.131509!3d36.2322803!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601da90031ae2d8f%3A0x7f963f87b3fc791!2z54mb5LyP5bGx!5e0!3m2!1sen!2sjp!4v1795913139977!5m2!1sen!2sjp"
+  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12873.38144774819!2d138.1334083!3d36.2311036!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601da90031ae2d8f%3A0x7f963f87b3fc791!2z54mb5LyP5bGx!5e0!3m2!1sja!2sjp!4v1795948260012!5m2!1sja!2sjp"
   >}}
 
 牛伏山への道は整備されているものの、ところどころ木道が壊れていました。
@@ -413,28 +414,28 @@ Googleマップ上では渋滞表示はなかったのですが、実際には�
 ### 白樺湖展望台
 
 {{< google-maps-2
-  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d103130.04635562067!2d138.2084292!3d36.1223902!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601c539f50467fcf%3A0x1152d9daf47953b8!2z55m95qi65rmW5bGV5pyb5Y-w6aeQ6LuK5aC0!5e0!3m2!1sen!2sjp!4v1795832274459!5m2!1sen!2sjp"
+  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12896.43735711078!2d138.2004447!3d36.0908226!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601c539f50467fcf%3A0x1152d9daf47953b8!2z55m95qi65rmW5bGV5pyb5Y-w6aeQ6LuK5aC0!5e0!3m2!1sja!2sjp!4v1795948367366!5m2!1sja!2sjp"
   >}}
 
 
 ### 霧ヶ峰富士見台展望台
 
 {{< google-maps-2
-  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d103143.16038408283!2d138.18508325273444!3d36.11240596453276!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601c53de3755bf1f%3A0x1cb46ac6084f5d0e!2z6Zyn44O25bOwIOWvjOWjq-imi-WPsCDlsZXmnJvlj7A!5e0!3m2!1sen!2sjp!4v1795832335549!5m2!1sen!2sjp"
+  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12896.71756686619!2d138.1899915!3d36.0891148!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601c53de3755bf1f%3A0x1cb46ac6084f5d0e!2z6Zyn44O25bOwIOWvjOWjq-imi-WPsCDlsZXmnJvlj7A!5e0!3m2!1sja!2sjp!4v1795948316290!5m2!1sja!2sjp"
   >}}
 
 
 ### 道の駅美ヶ原高原
 
 {{< google-maps-2
-  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d102987.51662798313!2d138.1395433!3d36.2307505!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601da98f6014a045%3A0x35129f6217ffcd58!2sRoadside%20Station%20Utsukushigahara%20Kogen%20Parking%20Lot!5e0!3m2!1sen!2sjp!4v1795833325477!5m2!1sen!2sjp"
+  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12873.52503689129!2d138.1429015!3d36.2302314!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601da8bfe4d49089%3A0x249d2ab57d43f14!2z6YGT44Gu6aeFIOe-juODtuWOn-mrmOWOnw!5e0!3m2!1sja!2sjp!4v1795948082403!5m2!1sja!2sjp"
   >}}
 
 
 ### 牛伏山
 
 {{< google-maps-2
-  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d103001.24774809586!2d138.1409849!3d36.2203234!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601da90031ae2d8f%3A0x7f963f87b3fc791!2z54mb5LyP5bGx!5e0!3m2!1sen!2sjp!4v1795832372339!5m2!1sen!2sjp"
+  url="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12873.38144774819!2d138.1334083!3d36.2311036!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601da90031ae2d8f%3A0x7f963f87b3fc791!2z54mb5LyP5bGx!5e0!3m2!1sja!2sjp!4v1795948260012!5m2!1sja!2sjp"
   >}}
 
 
