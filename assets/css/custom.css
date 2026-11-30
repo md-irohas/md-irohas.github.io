@@ -28,3 +28,36 @@
     width: calc(100% - 5px);
     margin: 0px !important;
 }
+
+/* Header logo: circular, 40px */
+.main-menu img.logo {
+    width: 40px !important;
+    height: 40px !important;
+    max-width: 40px !important;
+    max-height: 40px !important;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Floating header: background opacity (0 = transparent, 100 = opaque) */
+:root {
+    --header-bg-opacity: 40%;
+}
+
+.fixed.inset-x-0 > div > .backdrop-blur-xl {
+    background-color: color-mix(in srgb, rgba(var(--color-neutral), 1) var(--header-bg-opacity), transparent) !important;
+}
+
+.dark .fixed.inset-x-0 > div > .backdrop-blur-xl {
+    background-color: color-mix(in srgb, rgba(var(--color-neutral-800), 1) var(--header-bg-opacity), transparent) !important;
+}
+
+/* Homepage (background layout): extra space above/below the profile block */
+:root {
+    --home-profile-padding-y: 4rem;
+}
+
+article.prose .relative.z-10.flex-col.items-center.justify-center {
+    padding-top: var(--home-profile-padding-y) !important;
+    padding-bottom: var(--home-profile-padding-y) !important;
+}
