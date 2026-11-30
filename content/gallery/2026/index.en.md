@@ -98,6 +98,16 @@ showRelatedContent = false
 <img src="DSC06885.jpg" alt="DSC06885.jpg" class="grid-w33" />
 <img src="IMG_0555.jpg" alt="IMG_0555.jpg" class="grid-w33" />
 <img src="IMG_0580.jpg" alt="IMG_0580.jpg" class="grid-w33" />
+
+<img src="DSC07461.jpg" alt="DSC07461.jpg" class="grid-w33" />
+<img src="DSC07505.jpg" alt="DSC07505.jpg" class="grid-w33" />
+<img src="IMG_1838.jpg" alt="IMG_1838.jpg" class="grid-w33" />
+<img src="IMG_1838-Portrait.jpg" alt="IMG_1838-Portrait.jpg" class="grid-w33" />
+<img src="IMG_1862.jpg" alt="IMG_1862.jpg" class="grid-w33" />
+<img src="IMG_1864.jpg" alt="IMG_1864.jpg" class="grid-w33" />
+<img src="IMG_1865.jpg" alt="IMG_1865.jpg" class="grid-w33" />
+<img src="IMG_1876.jpg" alt="IMG_1876.jpg" class="grid-w33" />
+<img src="IMG_1885.jpg" alt="IMG_1885.jpg" class="grid-w33" />
 {{< /gallery >}}
 
 
@@ -117,3 +127,6 @@ showRelatedContent = false
 {{< article link="/blog/2026-07-03-photo-udo-jingu/" >}}
 {{< article link="/blog/2026-07-12-photo-cape-toi/" >}}
 {{< article link="/blog/2026-09-10-photo-satsuma-peninsula/" >}}
+{{< article link="/blog/2026-09-23-photo-cape-sata/" >}}
+{{< article link="/blog/2026-09-25-travel-miyazaki-kagoshima/" >}}
+{{< article link="/blog/2026-11-05-photo-venus-line-utsukushigahara/" >}}
