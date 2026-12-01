@@ -56,6 +56,12 @@ googleDriveUrl = ''
 In \<Month\> \<Year\>, ...
 
 
+{{< carousel
+  images="{IMG_XXXX.jpg,IMG_XXXX.jpg}"
+  captions="{IMG_XXXX.jpg:Caption of XXXX,IMG_XXXX.jpg:Caption of XXXX}"
+  >}}
+
+
 ### \<Place\>
 
 > The main story includes maps, photos, and links.

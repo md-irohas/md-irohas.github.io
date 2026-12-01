@@ -4,7 +4,6 @@ date = '{{ now.Format "2006-01-02" }}'
 categories = ['Blog (Camping)']
 tags = ['Camping', 'Photo', '<Prefecture>', '<Kind-of-Camp-Site>', '<Kind-of-Place>']
 
-# externalUrl = 'https://medium.com/...'
 isCJKLanguage = false
 description = '🏕️ A blog post about my photos I took at XXXX I stayed in Month 202X.'
 summary = '📍 <Place>'
@@ -14,10 +13,6 @@ draft = true
 # Params
 googlePhotoUrl = ''
 googleDriveUrl = ''
-
-[build]
-render = false
-list = 'local'
 +++
 
 
@@ -26,6 +21,11 @@ list = 'local'
 In \<Month\> \<Year\>, ...
 
 > The main story includes maps, photos, and links.
+
+{{< carousel
+  images="{IMG_XXXX.jpg,IMG_XXXX.jpg}"
+  captions="{IMG_XXXX.jpg:Caption of XXXX,IMG_XXXX.jpg:Caption of XXXX}"
+  >}}
 
 {{< google-maps-2 "#" >}}
 
@@ -74,5 +74,3 @@ In \<Month\> \<Year\>, ...
 ## Change History
 
 - 202X/XX/XX: First version.
-
-

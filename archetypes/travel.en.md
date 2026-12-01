@@ -24,6 +24,13 @@ draft = false
 
 Some sentences...
 
+
+{{< carousel
+  images="{IMG_XXXX.jpg,IMG_XXXX.jpg}"
+  captions="{IMG_XXXX.jpg:Caption of XXXX,IMG_XXXX.jpg:Caption of XXXX}"
+  >}}
+
+
 {{< google-maps-2
     url="#"
     >}}

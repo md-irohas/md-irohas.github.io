@@ -55,6 +55,12 @@ googleDriveUrl = ''
 > 202X年X月、...
 
 
+{{< carousel
+  images="{IMG_XXXX.jpg,IMG_XXXX.jpg}"
+  captions="{IMG_XXXX.jpg:Caption of XXXX,IMG_XXXX.jpg:Caption of XXXX}"
+  >}}
+
+
 ### \<場所\>
 
 > マップ、画像、リンクなどを含む記事を書きます。

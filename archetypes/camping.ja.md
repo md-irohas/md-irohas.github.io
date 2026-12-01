@@ -4,7 +4,6 @@ date = '{{ now.Format "2006-01-02" }}'
 categories = ['ブログ（キャンプ）']
 tags = ['キャンプ', '写真', '<都道府県>', '<キャンプ場の種類>', '<場所の種類>']
 
-# externalUrl = 'https://note.com/...'
 isCJKLanguage = true
 description = '🏕️ 2025年3月に〜キャンプ場でキャンプしたときの写真です。'
 summary = '📍 <キャンプ場>'
@@ -14,10 +13,6 @@ draft = true
 # Params
 googlePhotoUrl = ''
 googleDriveUrl = ''
-
-[build]
-render = false
-list = 'local'
 +++
 
 
@@ -26,6 +21,11 @@ list = 'local'
 > 202X年X月、...
 
 > マップ、画像、リンクなどを含む記事を書きます。
+
+{{< carousel
+  images="{IMG_XXXX.jpg,IMG_XXXX.jpg}"
+  captions="{IMG_XXXX.jpg:Caption of XXXX,IMG_XXXX.jpg:Caption of XXXX}"
+  >}}
 
 {{< google-maps-2
   url="#"
